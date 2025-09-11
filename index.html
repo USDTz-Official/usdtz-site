@@ -1,149 +1,153 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>USDT.z — Tether USD Bridged (ZED20)</title>
-  <meta name="description" content="USDT.z — Tether USD Bridged (ZED20) utility token on BNB Chain. Neutral, informational website with contract, tokenomics and official links." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="36x36" href="assets/logo_36.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/logo_512.png">
 
   <!-- Open Graph / Twitter -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="USDT.z — Tether USD Bridged (ZED20)" />
-  <meta property="og:description" content="Utility token on BNB Chain. Contract, tokenomics and official links." />
-  <meta property="og:url" content="https://ubboemius.com" />
-  <meta property="og:image" content="/assets/logo_512.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="USDT.z — Tether USD Bridged (ZED20)" />
-  <meta name="twitter:description" content="Utility token on BNB Chain. Contract, tokenomics and official links." />
-  <meta name="twitter:image" content="/assets/logo_512.png" />
-
-  <!-- Favicon / App Icon -->
-  <link rel="icon" href="/assets/logo_36.png" />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="USDT.z — Tether USD Bridged (ZED20)">
+  <meta property="og:description" content="Utility token on BNB Chain. Contract, tokenomics and official links.">
+  <meta property="og:image" content="assets/logo_512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="USDT.z — Tether USD Bridged (ZED20)">
+  <meta name="twitter:description" content="Utility token on BNB Chain. Contract, tokenomics and official links.">
+  <meta name="twitter:image" content="assets/logo_512.png">
 
   <style>
-    :root{
-      --bg:#0b1115; --card:#101820; --muted:#7e8b99; --text:#e8f0f5;
-      --brand:#26A17B; --brand-2:#1d8a69; --border:rgba(255,255,255,.08); --success:#3ddc97;
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #0d1117;
+      color: #e6edf3;
+      line-height: 1.6;
     }
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;line-height:1.55;background:var(--bg);color:var(--text)}
-    a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
-    .wrap{max-width:1060px;margin:0 auto;padding:24px}
-    header{display:flex;align-items:center;gap:14px;padding:10px 0 24px}
-    header img.logo{width:36px;height:36px;border-radius:50%}
-    header .title{font-weight:700;letter-spacing:.2px}
-    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;margin:8px 0 24px}
-    @media (max-width:880px){.hero{grid-template-columns:1fr}}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
-    h1{font-size:clamp(24px,3.4vw,36px);margin:6px 0 8px}
-    h2{font-size:20px;margin:0 0 10px}
-    p{margin:0 0 10px;color:#cfe3ee}
-    .muted{color:var(--muted)} .small{font-size:13px}
-    .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:#0e1419;color:var(--text);cursor:pointer}
-    .btn:hover{background:#0c1217}
-    .btn.brand{background:var(--brand);border-color:transparent;color:#04261b;font-weight:700}
-    .btn.brand:hover{background:var(--brand-2)}
-    code.addr{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;color:#d7ffef}
-    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-    @media (max-width:780px){.grid{grid-template-columns:1fr}}
-    .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-    .tokenomics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-    @media (max-width:640px){.tokenomics{grid-template-columns:1fr}}
-    .pill{border:1px solid var(--border);border-radius:999px;padding:8px 12px;display:inline-flex;gap:8px;align-items:center}
-    footer{margin:28px 0 16px;color:var(--muted)}
-    .hr{height:1px;background:var(--border);margin:18px 0}
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .card {
+      background: #161b22;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      background: #238636;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      margin-right: 10px;
+      font-size: 14px;
+    }
+    .btn:hover {
+      background: #2ea043;
+    }
+    .small { font-size: 14px; color: #8b949e; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width:768px){.grid{grid-template-columns:1fr}}
+    .header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+    .header .logo { width: 36px; height: 36px; }
+    h1, h2, h3 { margin: 0 0 10px; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #30363d; font-size: 13px; color: #8b949e; text-align: center; }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <img class="logo" src="/assets/logo_36.png" alt="USDT.z logo" />
+  <div class="container">
+    <!-- Header with Logo -->
+    <header class="header">
+      <img src="assets/logo_36.png" alt="USDT.z logo" class="logo">
       <div>
-        <div class="title">USDT.z — Tether USD Bridged (ZED20)</div>
-        <div class="muted small">Utility token on BNB Chain</div>
+        <h1>USDT.z — Tether USD Bridged (ZED20)</h1>
+        <p>Utility token on BNB Chain</p>
       </div>
     </header>
 
-    <section class="hero">
-      <div class="card">
-        <h1>USDT.z — Tether USD Bridged (ZED20)</h1>
-        <p>USDT.z is a utility token on <strong>BNB Chain</strong>, representing a bridged form of Tether USD for cross‑chain interoperability and tooling compatibility. This website is strictly informational and does not provide investment advice.</p>
-        <div class="btns">
-          <a class="btn brand" href="https://bscscan.com/token/0x2f811f72001ffD4d2B7e34398034390cE0042Dcf" target="_blank" rel="noopener">View on BscScan</a>
-          <a class="btn" href="#contract">Copy contract</a>
-        </div>
-      </div>
-      <div class="card">
-        <h2 id="contract">Contract</h2>
-        <p class="muted small">BNB Chain (BEP‑20)</p>
-        <div class="row">
-          <code class="addr" id="contractAddr">0x2f811f72001ffD4d2B7e34398034390cE0042Dcf</code>
-          <button class="btn" id="copyBtn" aria-label="Copy contract">Copy</button>
-        </div>
-        <div class="hr"></div>
-        <p class="small muted">Verified on BscScan. No promises of returns. No token sale on this website.</p>
-      </div>
-    </section>
-
+    <!-- Main Info -->
     <section class="grid">
       <div class="card">
-        <h2>About</h2>
-        <p>USDT.z — Tether USD Bridged (ticker: ZED20) focuses on basic infrastructure compatibility. The project’s communication is neutral: it does not market performance, yield, or investment expectations. Any tooling and integrations aim at utility and transparency.</p>
+        <h2>USDT.z — Tether USD Bridged (ZED20)</h2>
+        <p>USDT.z is a utility token on <b>BNB Chain</b>, representing a bridged form of Tether USD for cross‑chain interoperability and tooling compatibility. This website is strictly informational and does not provide investment advice.</p>
+        <a href="https://bscscan.com/token/0x2f811f72001ffD4d2B7e34398034390cE0042Dcf" target="_blank" class="btn">View on BscScan</a>
+        <button id="copyBtn" class="btn">Copy contract</button>
       </div>
+
       <div class="card">
-        <h2>Tokenomics</h2>
-        <div class="tokenomics">
-          <div class="pill"><span>Chain:</span><strong>BNB Chain</strong></div>
-          <div class="pill"><span>Standard:</span><strong>BEP‑20</strong></div>
-          <div class="pill"><span>Ticker:</span><strong>ZED20</strong></div>
-          <div class="pill"><span>Decimals:</span><strong>18</strong></div>
-        </div>
+        <h3>Contract</h3>
+        <p id="contractAddr">0x2f811f72001ffD4d2B7e34398034390cE0042Dcf</p>
+        <p class="small">Verified on BscScan. No promises of returns. No token sale on this website.</p>
       </div>
     </section>
 
-    <section class="grid" style="margin-top:18px">
+    <!-- About + Tokenomics -->
+    <section class="grid">
       <div class="card">
-        <h2>Official Links</h2>
-        <ul class="small" style="margin:0;padding-left:18px;line-height:1.9">
-          <li><strong>Website:</strong> <a href="https://ubboemius.com" target="_blank" rel="noopener">ubboemius.com</a></li>
-          <li><strong>Twitter (X):</strong> <a href="https://x.com/USDTz_Official" target="_blank" rel="noopener">@USDTz_Official</a></li>
-          <li><strong>Telegram (Channel):</strong> <a href="https://t.me/usdtz_official" target="_blank" rel="noopener">t.me/usdtz_official</a></li>
-          <li><strong>GitHub (Org):</strong> <a href="https://github.com/USDTz-Official" target="_blank" rel="noopener">USDTz-Official</a></li>
-          <li><strong>Email:</strong> <a href="mailto:info@ubboemius.com">info@ubboemius.com</a> <span class="muted">(support: <a href="mailto:support@ubboemius.com">support@ubboemius.com</a>)</span></li>
-          <li><strong>Logo (SVG):</strong> <a href="https://raw.githubusercontent.com/USDTz-Official/usdtz-logo/main/logo.svg" target="_blank" rel="noopener">logo.svg</a></li>
+        <h3>About</h3>
+        <p>USDT.z — Tether USD Bridged (ticker: ZED20) focuses on basic infrastructure compatibility. The project’s communication is neutral: it does not market performance, yield, or investment expectations. Any tooling and integrations aim at utility and transparency.</p>
+      </div>
+
+      <div class="card">
+        <h3>Tokenomics</h3>
+        <ul>
+          <li><b>Chain:</b> BNB Chain</li>
+          <li><b>Ticker:</b> ZED20</li>
+          <li><b>Standard:</b> BEP-20</li>
+          <li><b>Decimals:</b> 18</li>
         </ul>
       </div>
-      <div class="card">
-        <h2>Notes</h2>
-        <ul class="small" style="margin:0;padding-left:18px;line-height:1.9">
-          <li>This site provides information only.</li>
-          <li>No token sale is conducted here.</li>
-          <li>Always verify the contract address before any interaction.</li>
-        </ul>
-      </div>
+    </section>
+
+    <!-- Links -->
+    <section class="card">
+      <h3>Official Links</h3>
+      <ul>
+        <li><b>Website:</b> <a href="https://ubboemius.com" target="_blank">ubboemius.com</a></li>
+        <li><b>Twitter X:</b> <a href="https://x.com/USDTz_Official" target="_blank">@USDTz_Official</a></li>
+        <li><b>Telegram (Channel):</b> <a href="https://t.me/usdtz_official" target="_blank">t.me/usdtz_official</a></li>
+        <li><b>GitHub (Org):</b> <a href="https://github.com/USDTz-Official" target="_blank">USDTz-Official</a></li>
+        <li><b>Email:</b> <a href="mailto:info@ubboemius.com">info@ubboemius.com</a> (support: support@ubboemius.com)</li>
+        <li><b>Logo (PNG/SVG):</b> <a href="assets/logo_512.png" target="_blank">logo.png</a>, <a href="assets/logo.svg" target="_blank">logo.svg</a></li>
+      </ul>
+    </section>
+
+    <!-- Notes -->
+    <section class="card">
+      <h3>Notes</h3>
+      <ul>
+        <li>This site provides information only.</li>
+        <li>No token sale is conducted here.</li>
+        <li>Always verify the contract address before any interaction.</li>
+      </ul>
     </section>
 
     <footer>
-      <div class="hr"></div>
-      <div class="small">
-        <strong>Disclaimer.</strong> All information presented by USDT.z (Tether USD Bridged — ZED20) is strictly informational and does not constitute investment advice, an offer, a solicitation, or a guarantee of future performance. The project does not make any promises of returns. For inquiries: <a href="mailto:info@ubboemius.com">info@ubboemius.com</a>.
-      </div>
+      <strong>Disclaimer:</strong> All information presented by USDT.z (Tether USD Bridged ZED20) is for informational purposes only.
     </footer>
   </div>
 
   <script>
     const copyBtn = document.getElementById('copyBtn');
     const addr = document.getElementById('contractAddr').innerText.trim();
-    copyBtn?.addEventListener('click', async () => {
-      try{
+
+    copyBtn.addEventListener('click', async () => {
+      try {
         await navigator.clipboard.writeText(addr);
-        copyBtn.innerText = 'Copied';
-        copyBtn.style.background = 'var(--success)';
-        setTimeout(()=>{copyBtn.innerText='Copy';copyBtn.style.background='';}, 1600);
-      }catch(e){
-        alert('Copy failed. Please copy manually: '+addr);
+        copyBtn.innerText = 'Copied!';
+        copyBtn.style.background = '#2ea043';
+        setTimeout(() => {
+          copyBtn.innerText = 'Copy contract';
+          copyBtn.style.background = '#238636';
+        }, 1500);
+      } catch (err) {
+        alert('Copy failed. Please copy manually: ' + addr);
       }
     });
   </script>
